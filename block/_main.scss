@@ -1,0 +1,25 @@
+.countries {
+  width: 18%;
+  font-family: 'Courier New', Courier, monospace;
+  background-color: rgb(73, 11, 73);
+  border-radius: 16px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.countries__wrapper{
+    width: 90%;
+    display: flex;
+    gap: 30px;
+    margin: auto;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    height: auto;
+    
+}
